@@ -136,7 +136,7 @@ const About = () => {
     'Cloud Computing',
   ];
 
-  // const education = ['Ph.D in Civil and Environmental Engineering, University of Washington, 2025 (expected)',
+  // const education = ['Ph.D in Civil and Environmental Engineering, University of Washington, 2026 (expected)',
   //   'M.S. in Civil and Environmental Engineering, University of Washington, 2022',
   //   'B.Tech. in Civil Engineering (Honors), IIT Gandhinagar, 2021'];
 
@@ -148,17 +148,23 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              I study Earth's surface water resources and explore sustainable, and efficient ways in
+              {/* I study Earth's surface water resources and explore sustainable, and efficient ways in
               the applications of these water resources. My work leverages satellite remote sensing
               and modeling to develop practical tools that bridge the gap between research and
-              real-world applications!
+              real-world applications! */}
+              I seek to understand freshwater systems as they truly exist, shaped by nature and
+              increasingly by human activity. Drawing on the empirical roots of hydrology, I combine
+              Earth observations, physical reasoning, and modern computational tools to explore how
+              water moves and connects across scales. To me, models are instruments of inquiry, not
+              substitutes for understanding. I seek not merely to predict water, but to learn from
+              it.
             </p>
             <p>
               <strong>Education</strong>
               <ul>
                 <li>
                   <p>
-                    Ph.D in Civil and Environmental Engineering, University of Washington, 2025 ({' '}
+                    Ph.D in Civil and Environmental Engineering, University of Washington, 2026 ({' '}
                     <a href="/phd_defense.pdf" target="_blank" rel="noreferrer">
                       Link to my PhD Defense PPT
                     </a>{' '}

@@ -196,14 +196,17 @@ const Hero = () => {
   const four = (
     <>
       <p>
-        I build <strong>satellite and model-driven decision-support systems</strong> for water,
+        {/* I build <strong>satellite and model-driven decision-support systems</strong> for water,
         climate, agriculture, and environmental management, combining Earth observations, climate
         data, and geospatial modeling into scalable tools for real-world decision-making. My work
         focuses on operational water intelligence, uncertainty-aware modeling, and deployable
-        systems that move science from research into use by stakeholders across multiple countries.
+        systems that move science from research into use by stakeholders across multiple countries. */}
+        I am a hydrologist by training, an observer by instinct, and a curious student of the
+        natural world. I believe good hydrology begins with careful observations and the questions
+        they inspire.
       </p>
 
-      <p>
+      {/* <p>
         I hold a Ph.D. in{' '}
         <strong>Civil & Environmental Engineering, with a minor in Data Science</strong>, from the
         University of Washington, where I conducted research in the{' '}
@@ -222,6 +225,32 @@ const Hero = () => {
         , awarded annually to a{' '}
         <strong>top Ph.D. student in UW&apos;s Hydrology &amp; Hydrodynamics program </strong>
         based on dissertation, scholarship, and academic performance.
+      </p> */}
+      <p>
+        I am currently a <strong>Postdoctoral Research Associate</strong> at the{' '}
+        <strong>University of Massachusetts Amherst</strong>, working with{' '}
+        <a
+          href="https://www.umass.edu/engineering/about/directory/colin-gleason"
+          target="_blank"
+          rel="noreferrer">
+          Prof. Colin Gleason
+        </a>
+        . I earned my Ph.D. in{' '}
+        <strong>Civil &amp; Environmental Engineering, with a minor in Data Science</strong> from
+        the University of Washington, where I conducted research in the{' '}
+        <a href="https://saswe.net/" target="_blank" rel="noreferrer">
+          SASWE Lab
+        </a>
+        . My doctoral research was recognized with the{' '}
+        <span className="accent-highlight">
+          <a
+            href="https://www.ce.washington.edu/news/article/2026-06-05/honors-awards#:~:text=Shahzaib%20Khan%20(CEE%20Ph.D.%20'26)%20received%20the%20Ronald%20and%20Mary%20Nece%20Endowed%20Fellowship"
+            target="_blank"
+            rel="noreferrer">
+            2026 Ronald and Mary Nece Endowed Fellowship
+          </a>
+        </span>
+        .
       </p>
     </>
   );
